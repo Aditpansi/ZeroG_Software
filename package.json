@@ -1,0 +1,46 @@
+{
+  "name": "zero-g-dashboard",
+  "version": "1.0.0",
+  "description": "Zero Gravitation Dashboard (Flask + Electron)",
+  "author": "Enlivening Technologies Pvt. Ltd.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.enlivening.zerog",
+    "productName": "Zero G Dashboard",
+    "asar": true,
+    "asarUnpack": ["backend/**"],
+    "files": [
+      "backend/**/*",
+      "frontend/**/*",
+      "main.js",
+      "ZERO_G.ico",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "ZERO_G.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Zero G Dashboard"
+    },
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    }
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "type": "commonjs"
+}

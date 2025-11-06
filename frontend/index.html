@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero G Dashboard</title>
+    <link rel="stylesheet" href="Assest/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen">
+        <img src="C:\Users\momen\Desktop\ZeroG_Software\frontend\Assest\image\enlive.jpeg" alt="Company Logo" class="splash-logo">
+    </div>
+    <div class="dashboard">
+        <!-- Title Bar -->
+       <div class="title-bar">
+            <div class="title animated-text">ZERO GRAVITY</div>
+
+                <div class="nav-icons-right">
+                    <div class="info info-icon">
+                    <i class="bi bi-info-square"></i>
+                    <div class="tooltip">
+                        Version 1.0.0<br>Developed by Enlivening Technologies Pvt. Ltd.
+                    </div>
+                    </div>
+
+                    <button class="action-btn"id="launchBtn">CHANGE VIEW</button>
+                </div>
+        </div>
+
+        <div class="antenna-container"id="antennaView">
+            <div class="antenna-wrapper">
+                <img src="C:\Users\momen\Desktop\ZeroG_Software\frontend\Assest\image\Antenna-Rig.png" alt="Antenna Rig" class="antenna-image">
+                <!-- SVG for arrows -->
+                <svg class="arrows-svg" id="arrowsSvg"></svg>
+                <div class="labels-container" id="labelsContainer">
+                    
+                </div>
+            </div>
+
+        </div>
+
+          <!-- LOAD - CELL Grid -->
+        <div class="loadcell-grid"id="gridView">
+           <div class="loadcell-row">
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 1</span>
+                    <span class="loadcell-value2" id="loadCellValue1">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 2</span>
+                    <span class="loadcell-value2" id="loadCellValue2">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 3</span>
+                    <span class="loadcell-value2" id="loadCellValue3">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 4</span>
+                    <span class="loadcell-value2" id="loadCellValue4">--</span>
+                </div>
+            </div>
+
+            
+            <div class="loadcell-row">
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 5</span>
+                    <span class="loadcell-value2" id="loadCellValue5">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 6</span>
+                    <span class="loadcell-value2" id="loadCellValue6">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 7</span>
+                    <span class="loadcell-value2" id="loadCellValue7">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 8</span>
+                    <span class="loadcell-value2" id="loadCellValue8">--</span>
+                </div>
+            </div>
+
+            
+            <div class="loadcell-row">
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 9</span>
+                    <span class="loadcell-value2" id="loadCellValue9">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 10</span>
+                    <span class="loadcell-value2" id="loadCellValue10">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 11</span>
+                    <span class="loadcell-value2" id="loadCellValue11">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 12</span>
+                    <span class="loadcell-value2" id="loadCellValue12">--</span>
+                </div>
+            </div>
+
+            
+            <div class="loadcell-row">
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 13</span>
+                     <span class="loadcell-value2" id="loadCellValue13">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 14</span>
+                    <span class="loadcell-value2" id="loadCellValue14">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 15</span>
+                     <span class="loadcell-value2" id="loadCellValue15">--</span>
+                </div>
+                
+                 <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 16</span>
+                    <span class="loadcell-value2" id="loadCellValue16">--</span>
+                </div>
+            </div>
+
+           
+            <div class="loadcell-row">
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 17</span>
+                     <span class="loadcell-value2" id="loadCellValue17">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 18</span>
+                     <span class="loadcell-value2" id="loadCellValue18">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 19</span>
+                     <span class="loadcell-value2" id="loadCellValue19">--</span>
+                </div>
+                 <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 20</span>
+                     <span class="loadcell-value2" id="loadCellValue20">--</span>
+                </div>
+            </div>
+
+            
+            <div class="loadcell-row">
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 21</span>
+                     <span class="loadcell-value2" id="loadCellValue21">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 22</span>
+                     <span class="loadcell-value2" id="loadCellValue22">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 23</span>
+                     <span class="loadcell-value2" id="loadCellValue23">--</span>
+                </div>
+                 <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 24</span>
+                    <span class="loadcell-value2" id="loadCellValue24">--</span>
+                </div>
+            </div>
+
+            
+            <div class="loadcell-row">
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 25</span>
+                     <span class="loadcell-value2" id="loadCellValue25">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 26</span>
+                    <span class="loadcell-value2" id="loadCellValue26">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 27</span>
+                     <span class="loadcell-value2" id="loadCellValue27">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 28</span>
+                     <span class="loadcell-value2" id="loadCellValue28">--</span>
+                </div>
+            </div>
+
+            
+            <div class="loadcell-row">
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 29</span>
+                    <span class="loadcell-value2" id="loadCellValue29">--</span>
+                </div>
+                <div class="loadcell-item">
+                    <span class="loadcell-label2">LOAD - CELL 30</span>
+                    <span class="loadcell-value2" id="loadCellValue30">--</span>
+                </div>
+               
+            </div>
+        </div>
+
+    <script src="Assest/js/script.js"></script>
+</body>
+</html>

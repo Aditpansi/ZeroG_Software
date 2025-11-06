@@ -1,0 +1,4 @@
+flask
+flask-core
+pymodbus
+pyserial
